@@ -1,0 +1,9 @@
+langchain-community
+langchain-huggingface
+faiss-cpu
+pypdf
+torch
+sentence-transformers
+fastapi
+uvicorn
+python-multipart
